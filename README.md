@@ -1,4 +1,4 @@
-# vaasx-com
+# VAAS-X
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,149 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-vaasx-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://vaasx.com/
+VAAS-X provides outcome‑grounded persistent memory for AI agents and devices, enabling them to recall what worked across sessions and deployments. It offers a platform‑agnostic SDK, on‑device bootstrap, and a managed service with encrypted storage, supporting regulated industries and edge use‑cases. Free starter tier with no credit‑card required.
+
+**Areas:** AI · Memory · Devices · Platform · Persistent
+
+## VAAS-X on APIs.io
+
+Everything profiled for VAAS-X is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vaasx-com/](https://apis.io/providers/vaasx-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (17)
+
+- [VAAS-X Ac API](https://apis.io/apis/vaasx-com/vaasx-com-ac-api/) — The Ac API from VAAS-X, for ac.
+- [VAAS-X Admin API](https://apis.io/apis/vaasx-com/vaasx-com-admin-api/) — The Admin API from VAAS-X, for admin.
+- [VAAS-X Agent API](https://apis.io/apis/vaasx-com/vaasx-com-agent-api/) — The Agent API from VAAS-X, for agent.
+- [VAAS-X Billing API](https://apis.io/apis/vaasx-com/vaasx-com-billing-api/) — The Billing API from VAAS-X, for billing.
+- [VAAS-X Devices API](https://apis.io/apis/vaasx-com/vaasx-com-devices-api/) — The Devices API from VAAS-X, for devices.
+- [VAAS-X Episode API](https://apis.io/apis/vaasx-com/vaasx-com-episode-api/) — The Episode API from VAAS-X, for episode.
+- [VAAS-X Episodes API](https://apis.io/apis/vaasx-com/vaasx-com-episodes-api/) — The Episodes API from VAAS-X, for episodes.
+- [VAAS-X Free Signup API](https://apis.io/apis/vaasx-com/vaasx-com-free-signup-api/) — The Free Signup API from VAAS-X, for free signup.
+- [VAAS-X Health API](https://apis.io/apis/vaasx-com/vaasx-com-health-api/) — The Health API from VAAS-X, for health.
+- [VAAS-X Ingest API](https://apis.io/apis/vaasx-com/vaasx-com-ingest-api/) — The Ingest API from VAAS-X, for ingest.
+- [VAAS-X Internal API](https://apis.io/apis/vaasx-com/vaasx-com-internal-api/) — The Internal API from VAAS-X, for internal.
+- [VAAS-X Linked API](https://apis.io/apis/vaasx-com/vaasx-com-linked-api/) — The Linked API from VAAS-X, for linked.
+- [VAAS-X Me API](https://apis.io/apis/vaasx-com/vaasx-com-me-api/) — The Me API from VAAS-X, for me.
+- [VAAS-X Neighbours API](https://apis.io/apis/vaasx-com/vaasx-com-neighbours-api/) — The Neighbours API from VAAS-X, for neighbours.
+- [VAAS-X Outcome API](https://apis.io/apis/vaasx-com/vaasx-com-outcome-api/) — The Outcome API from VAAS-X, for outcome.
+- [VAAS-X Query API](https://apis.io/apis/vaasx-com/vaasx-com-query-api/) — The Query API from VAAS-X, for query.
+- [VAAS-X Webhook API](https://apis.io/apis/vaasx-com/vaasx-com-webhook-api/) — The Webhook API from VAAS-X, for webhook.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [VAAS-X Agentic Access](https://apis.io/agentic-access/vaasx-com/vaasx-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AcIngestRequest](https://apis.io/schemas/vaasx-com/vaasx-com-ac-ingest-request/)
+- [AcQueryRequest](https://apis.io/schemas/vaasx-com/vaasx-com-ac-query-request/)
+- [AdminCreateKeyRequest](https://apis.io/schemas/vaasx-com/vaasx-com-admin-create-key-request/)
+- [AdminSettingsUpdate](https://apis.io/schemas/vaasx-com/vaasx-com-admin-settings-update/)
+- [LimitsBody](https://apis.io/schemas/vaasx-com/vaasx-com-limits-body/)
+- [OutcomeRequest](https://apis.io/schemas/vaasx-com/vaasx-com-outcome-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vaasx Com Context](https://apis.io/jsonld/vaasx-com/vaasx-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [VAAS-X API Rules](https://apis.io/rules/vaasx-com/vaasx-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [VAAS-X Authentication](https://apis.io/security/vaasx-com/vaasx-com-authentication/)
+- [VAAS-X Domain Security](https://apis.io/security/vaasx-com/vaasx-com-domain-security/)
+- [VAAS-X Vulnerability Disclosure](https://apis.io/security/vaasx-com/vaasx-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [VAAS-X Plans Pricing](https://apis.io/plans/vaasx-com/vaasx-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://vaasx.com/)
+- [Documentation](https://vaasx.com/docs/index.html)
+- [Getting started](https://vaasx.com/docs/getting-started.html)
+- [API reference](https://vaasx.com/docs/api.html)
+- [Pricing](https://vaasx.com/pricing.html)
+- [Terms of service](https://vaasx.com/legal/terms.html)
+- [Privacy policy](https://vaasx.com/legal/privacy.html)
+
+## API Evangelist rating
+
+**Kin Score 55.9** — strong · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 59.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 47.6 |
+| Access clarity | 48.5 |
+
+**Agent readiness 34.4** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vaasx-com/](https://apis.io/providers/vaasx-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for VAAS-X: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vaasx-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
